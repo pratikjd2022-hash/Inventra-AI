@@ -1,0 +1,1 @@
+document.querySelectorAll('.flash').forEach((el)=>{setTimeout(()=>{el.style.transition='opacity .4s';el.style.opacity='0';},5000);});
